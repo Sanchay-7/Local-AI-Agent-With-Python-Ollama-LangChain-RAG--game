@@ -1,0 +1,46 @@
+# Python virtual environment
+
+venv/
+.venv/
+
+# Chroma DB (vector database)
+
+chroma_langchain_db/
+
+# Python cache files
+
+**pycache**/
+*.pyc
+*.pyo
+*.pyd
+
+# Environment variables
+
+.env
+
+# Jupyter Notebook checkpoints (if any)
+
+.ipynb_checkpoints/
+
+# OS files
+
+.DS_Store
+Thumbs.db
+
+# Logs
+
+*.log
+
+# VS Code settings (optional)
+
+.vscode/
+
+# Build / dist
+
+build/
+dist/
+*.egg-info/
+
+games_march2025_cleaned.csv
+.games_march2025_cleaned.csv
+.\games_march2025_cleaned.csv
